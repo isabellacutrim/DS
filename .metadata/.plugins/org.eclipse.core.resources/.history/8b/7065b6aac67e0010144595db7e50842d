@@ -1,0 +1,120 @@
+package view;
+	import java.awt.Color;
+	import java.awt.event.ActionEvent;
+	import java.awt.event.ActionListener;
+	import javax.swing.JButton;
+	import javax.swing.JFrame;
+	import javax.swing.JLabel;
+	import javax.swing.JTextField;
+	
+public class NotasMedia extends JFrame {
+		private JLabel lbNome;
+		private JLabel lbMateria;
+		private JLabel lbNota;
+		private JLabel lbNota2;
+		private JLabel lbNota3;
+		private JLabel lbNota4;
+		private JTextField txNome;
+		private JButton btExibir;
+		
+		private int n1;
+		private int n2;
+		private int n3;
+		private int n4;
+		
+		double media = (n1 + n2 + n3 + n4) / 4;
+	
+		public NotasMedia (){
+			setTitle("Média aluno");
+			setSize(800,600);
+			setDefaultCloseOperation(EXIT_ON_CLOSE);
+			setLocationRelativeTo(null);
+			setResizable(false);
+			setLayout(null);
+			//0getContantPane().setBackground(C)
+			
+			//pega materia 
+			//pega notas
+			//apresentar media e a materia
+			
+			
+			
+			lbNome = new JLabel();
+			lbNome.setText ("Nome aluno:");
+			lbNome.setBounds(60,95,120,40);//x y w h
+			add (lbNome);
+			
+			
+			lbMateria = new JLabel();
+			lbMateria.setText ("Materia:");
+			lbMateria.setBounds(60,130,120,40);//x y w h
+			add (lbMateria);
+			
+			
+			lbNota = new JLabel();
+			lbNota.setText ("nota aluno 1:");
+			lbNota.setBounds(60,160,120,40);//x y w h
+			add (lbNota);
+			
+			
+			lbNota2 = new JLabel();
+			lbNota2.setText ("nota aluno 2:");
+			lbNota2.setBounds(60,190,120,40);//x y w h
+			add (lbNota2);
+			
+			lbNota3 = new JLabel();
+			lbNota3.setText ("nota aluno 3:");
+			lbNota3.setBounds(60,220,120,40);//x y w h
+			add (lbNota3);
+			
+			
+			lbNota4 = new JLabel();
+			lbNota4.setText ("nota aluno 4:");
+			lbNota4.setBounds(60,250,120,40);//x y w h
+			add (lbNota4);
+			
+			txNome = new  JTextField();
+			txNome.setBounds(140,108,120,20);
+			add(txNome);
+			
+			txNome = new  JTextField();
+			txNome.setBounds(140,140,110,20);
+			add(txNome);
+			
+			txNome = new  JTextField();
+			txNome.setBounds(140,116,120,20);
+			add(txNome);
+			
+			txNome = new  JTextField();
+			txNome.setBounds(140,118,120,20);
+			add(txNome);
+			
+			txNome = new  JTextField();
+			txNome.setBounds(140,120,120,20);
+			add(txNome);
+			
+			
+			btExibir= new JButton();
+			btExibir.setText("Exibir dados");
+			btExibir.setBounds(280,100,120,30);
+			btExibir.setForeground(Color.PINK);
+			btExibir.setBackground(Color.BLACK);
+			
+			btExibir.addActionListener(new ActionListener() {
+				@Override
+				public void actionPerformed(ActionEvent e) {
+					String nome = txNome.getText();
+					//JOption
+					
+				}
+			});
+			add(btExibir);
+			
+			
+			setVisible(true);// ÚLTIMA LINHA DO C
+		
+		}
+}
+
+	
+
